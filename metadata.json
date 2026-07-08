@@ -1,0 +1,6 @@
+{
+  "name": "Smart Health PHC Portal",
+  "description": "A production-ready full-stack health center dashboard for Primary and Community Health Centres, featuring AI recommendations, stock forecasting, patient triage, and an AI-powered assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
